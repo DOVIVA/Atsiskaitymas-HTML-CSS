@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+  font-family: "Open Sans", arial, sans-serif;
+}
+:root {
+  --primary-color: #a2cf8d;
+  --secondary-color: white;
+  --third-color: #f2f2f2;
+  --fourth-color: #3f3f3f;
+  --hoover-color: #5c9d7d;
+}
+#wrapper {
+  max-width: 1200px;
+  min-width: 485px;
+}
+/* header dalis pradzia */
+.header_logo {
+  display: flex;
+}
+header {
+  display: flex;
+  background-image: url(../IMG/header.jpg);
+  background-size: cover;
+  width: 100%;
+  height: 35rem;
+  padding: 1rem;
+  color: var(--secondary-color);
+}
+/* header ir trecios sekcijos saraso stiliai */
+.header_list,
+.third_section_ul {
+  display: flex;
+  text-decoration: none;
+  list-style-type: none;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.heade_list_a {
+  text-decoration: none;
+  color: var(--secondary-color);
+}
+
+.header_main {
+  padding-top: 4rem;
+  text-align: center;
+}
+/* header taip pAt antros sekcijos pirmo mygtuko formatas ir antro mygtuko bei ketvirtos sekcijos mygtuko stliai */
+.header_btn,
+.second_section_first_btn,
+.second_section_second_btn,
+.fourth_section_btn {
+  border-radius: 20px;
+  color: var(--secondary-color);
+  background-color: var(--primary-color);
+  width: 10rem;
+  height: 3rem;
+  border: none;
+}
+.header_main_p {
+  color: var(--primary-color);
+}
+/* header dalis pabaiga */
+/* pirma sekcija - pradzia */
+/* pirmos ir trecios sekciju fonos splavos */
+.first_section,
+.third_section {
+  background-color: var(--third-color);
+}
+/* pirmos, trecios ir ketvirtos sekcijos h parametai */
+.first_section_h,
+.third_section_h,
+.fourth_section_h {
+  text-align: center;
+  padding-top: 2rem;
+}
+/* pirmos, trecios ir ketvirtos sekcijos hr parametai */
+.first_section_hr,
+.third_section_hr,
+.fourth_section_hr {
+  align-items: center;
+  width: 4rem;
+  border: solid black;
+}
+.first_section_articles {
+  display: flex;
+  text-align: center;
+  background-color: var(--secondary-color);
+  gap: 2rem;
+  padding-bottom: 2rem;
+  padding-top: 2rem;
+}
+.first_section article {
+  box-shadow: 0px 0px 15px 5px #cdcdcd;
+  padding: 2rem;
+}
+/* pirma sekcija pabaiga */
+/* antra sekcija pradzia */
+.second_section {
+  background-color: var(--fourth-color);
+  color: var(--secondary-color);
+  padding: 2rem;
+}
+/* antros sekcijos pirmo mygtuko tik spalvas pakeiciu, visi kiti nustatymai vienodi kaip kitu */
+.second_section_first_btn {
+  color: black;
+  background-color: var(--secondary-color);
+}
+.second_section_img1,
+.second_section_img2,
+.second_section_img3 {
+  position: relative;
+  width: 15rem;
+  display: flex;
+}
+.second_section_img1 {
+  z-index: 1;
+}
+.second_section_img2 {
+  z-index: 2;
+}
+.second_section_img3 {
+  z-index: 3;
+}
+/* trecia skecija */
+.third_section_ul {
+  justify-content: center;
+  padding: 2rem;
+}
+.third_section_first_ul_li {
+  color: var(--primary-color);
+}
+.third_section_img_container {
+  display: flex;
+  gap: 2rem;
+  padding-bottom: 2rem;
+  justify-content: center;
+}
+.third_section_img_container img {
+  width: 15rem;
+}
+/* trecia sekcija pabaiga */
+/* ketvirta sekcija pradzia */
+/* ketvitos sekcijos hr ir h daliu spalvu pakeitimas */
+.fourth_section_hr,
+.fourth_section_h {
+  color: var(--secondary-color);
+  border-color: white;
+}
+.fourth_section {
+  background-color: var(--fourth-color);
+}
+.fourth_section_form_and_img_container {
+  display: flex;
+  gap: 2rem;
+  padding-top: 2rem;
+}
+.fourth_section_form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.fourth_section_form_input_username,
+.fourth_section_form_input_email {
+  width: 12rem;
+  height: 2rem;
+}
+.fourth_section_form_input_text {
+  width: 26rem;
+  height: 15rem;
+}
+.fourth_section_form_input_username:hover,
+.fourth_section_form_input_email:hover,
+.fourth_section_form_input_text:hover {
+  background-color: var(--hoover-color);
+}
+.fourth_section_form_input_username,
+.fourth_section_form_input_email,
+.fourth_section_form_input_text {
+  background-color: rgb(209, 203, 203);
+}
+/* ketvirtos sekcijos pabaiga */
+footer {
+  background-color: rgb(44, 43, 43);
+  color: var(--secondary-color);
+  display: flex;
+}
+.footer_p::after {
+  content: "Meteor";
+  color: red;
+}
+.material-symbols-outlined {
+  border-radius: 50%;
+  background-color: var(--primary-color);
+}
